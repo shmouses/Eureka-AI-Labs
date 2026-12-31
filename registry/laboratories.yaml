@@ -1,0 +1,31 @@
+laboratories:
+  - id: electron-microscopy-lab
+    name: Electron Microscopy Lab
+    domain: Microscopy and spectroscopy
+    status: in-development
+    repository: null
+    notes: Development reported; repository and capabilities await technical review.
+  - id: photonics-lab
+    name: Computational Photonics Lab
+    domain: Photonics and electromagnetic simulation
+    status: proposed
+    repository: null
+    notes: Potential laboratory based on existing computational physics work.
+  - id: electrochemistry-lab
+    name: Electrochemistry Lab
+    domain: Electrochemical models and measurements
+    status: proposed
+    repository: null
+    notes: Potential environment for scientific model discovery.
+  - id: materials-discovery-lab
+    name: Materials Discovery Lab
+    domain: Adaptive materials and process optimization
+    status: proposed
+    repository: null
+    notes: Potential laboratory informed by earlier active learning work.
+  - id: synthetic-discovery-lab
+    name: Synthetic Scientific Discovery
+    domain: Procedurally generated experimental decision tasks
+    status: proposed
+    repository: null
+    notes: Initial benchmark domain for SciReason-RL.

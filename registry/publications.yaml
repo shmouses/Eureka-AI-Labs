@@ -1,0 +1,8 @@
+publications:
+  - id: autorec-paper
+    title: 'AutoREC: A software platform for developing reinforcement learning agents for equivalent circuit model generation from electrochemical impedance spectroscopy data'
+    url: https://arxiv.org/abs/2604.27266
+    year: 2026
+    projects: [autorec]
+    status: preprint
+    notes: Collaborative paper; check current version and citation metadata before public release.

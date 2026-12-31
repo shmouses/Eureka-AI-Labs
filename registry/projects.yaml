@@ -1,0 +1,82 @@
+projects:
+  - id: scireason-rl
+    name: SciReason-RL
+    type: research-platform
+    status: proposed
+    primary_program: reasoning-and-agency
+    secondary_programs: [learning-and-generalization]
+    repository: null
+    attribution: Planned independent project
+    description: Benchmark and compare scientific sequential decision strategies.
+  - id: eelspecnet
+    name: EELSpecNet
+    type: scientific-tool
+    status: existing
+    primary_program: perception-and-inference
+    secondary_programs: []
+    repository: https://github.com/shmouses/EELSpecNet
+    attribution: Existing public research; check authorship and license before integration.
+    description: Deep learning for EELS spectral signal reconstruction.
+  - id: richardson-lucy-net
+    name: Richardson-Lucy-Net
+    type: scientific-tool
+    status: existing
+    primary_program: perception-and-inference
+    secondary_programs: []
+    repository: https://github.com/shmouses/Richardson-Lucy-Net
+    attribution: Existing public repository; technical review pending.
+    description: Potential signal reconstruction asset.
+  - id: spectrum-image-analysis
+    name: SpectrumImageAnalysisPy
+    type: scientific-tool
+    status: existing
+    primary_program: perception-and-inference
+    secondary_programs: []
+    repository: https://github.com/shmouses/SpectrumImageAnalysisPy
+    attribution: Existing public repository; technical review pending.
+    description: Potential microscopy spectral-image analysis asset.
+  - id: spdfem
+    name: SPDFEM
+    type: simulation-engine
+    status: existing
+    primary_program: modeling-and-simulation
+    secondary_programs: []
+    repository: https://github.com/shmouses/SPDFEM
+    attribution: Existing public research software; check attribution and license before integration.
+    description: Finite-element electromagnetic and photonic simulation.
+  - id: automatoor
+    name: AutoMatOOr
+    type: scientific-tool
+    status: existing
+    primary_program: reasoning-and-agency
+    secondary_programs: [modeling-and-simulation]
+    repository: https://github.com/shmouses/AutoMatOOr
+    attribution: Existing public repository; individual contributions and integration to be reviewed.
+    description: Scientific ML and optimization workflow.
+  - id: autorec
+    name: AutoREC
+    type: collaborative-research
+    status: existing
+    primary_program: reasoning-and-agency
+    secondary_programs: [learning-and-generalization]
+    repository: https://github.com/AUTODIAL/AutoREC
+    attribution: Collaborative AUTODIAL research; Shayan is a co-author, not sole owner.
+    description: Reinforcement learning for electrochemical circuit model generation.
+  - id: hitl-active-learning
+    name: Human-in-the-loop Adaptive Active Learning
+    type: research-project
+    status: existing
+    primary_program: reasoning-and-agency
+    secondary_programs: []
+    repository: https://github.com/shmouses/HITL_Adaptive_Active_Learning_Lithium
+    attribution: Collaborative research; check authorship and license before integration.
+    description: Sequential optimization of experimental conditions.
+  - id: soke-graph
+    name: SOKE Graph
+    type: collaborative-research
+    status: existing
+    primary_program: reasoning-and-agency
+    secondary_programs: [perception-and-inference]
+    repository: null
+    attribution: Collaborative research; repository and individual contributions to confirm.
+    description: Scientific knowledge representation and reasoning.

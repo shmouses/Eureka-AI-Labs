@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img" aria-label="Proposed research path from existing scientific tools to benchmark experiments, connected digital laboratories and cross-domain transfer">
+<title>Proposed research path from existing scientific tools to benchmark experiments, connected digital laboratories and cross-domain transfer</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 218 48 H 231" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="10" y="15" width="208" height="66" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="114.0" y="46.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Scientific tools</text>
+<text x="114.0" y="72" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">existing foundations</text>
+<path d="M 441 48 H 454" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="233" y="15" width="208" height="66" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="337.0" y="46.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">SciReason-RL</text>
+<text x="337.0" y="72" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">first benchmark</text>
+<path d="M 664 48 H 677" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="456" y="15" width="208" height="66" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="560.0" y="46.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Connected digital labs</text>
+<text x="560.0" y="72" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">proposed integration</text>
+<rect x="679" y="15" width="208" height="66" rx="6" stroke="#b98544" stroke-width="1.2" fill="#faf1e0"/>
+<text x="783.0" y="46.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Cross-domain transfer</text>
+<text x="783.0" y="72" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">long-term research</text>
+<path d="M 114 101 H 783" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<text x="450" y="124" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#78968a" text-anchor="middle" font-weight="400">Increasing evidence for generalizable scientific decision-making</text>
+</svg>

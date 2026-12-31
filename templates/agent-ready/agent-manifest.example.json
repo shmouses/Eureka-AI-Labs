@@ -1,0 +1,21 @@
+{
+  "schema_version": "eureka-agent-manifest/0.1",
+  "id": "replace-with-stable-project-id",
+  "role": "replace-with-scientific-tool-or-digital-lab-or-research-platform",
+  "status": "proposed",
+  "description": "Replace with a verified scientific purpose.",
+  "entry_points": {
+    "human_readme": "README.md",
+    "agent_guidance": "AGENTS.md"
+  },
+  "requirements": {},
+  "commands": {},
+  "generated_paths": [],
+  "scientific_runtime": null,
+  "external_tool_server": null,
+  "permissions": {
+    "note": "Descriptive metadata only; no authority is granted by this manifest.",
+    "default": "local inspection",
+    "requires_explicit_authorization": ["dependency installation", "network access", "remote mutations", "publication", "private data access", "instrument control"]
+  }
+}

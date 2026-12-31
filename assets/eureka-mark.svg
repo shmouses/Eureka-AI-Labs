@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img" aria-labelledby="title">
+<title id="title">Eureka AI Labs mark</title>
+<g fill="none" stroke="#168477" stroke-width="2.1">
+<ellipse cx="44" cy="44" rx="35" ry="17" transform="rotate(-35 44 44)"/>
+<ellipse cx="44" cy="44" rx="35" ry="17" transform="rotate(35 44 44)"/>
+<ellipse cx="44" cy="44" rx="17" ry="34"/>
+</g>
+<circle cx="44" cy="44" r="5" fill="#168477"/>
+<circle cx="71" cy="24" r="4.7" fill="#168477"/>
+<circle cx="25" cy="71" r="3.7" fill="#b97740"/>
+</svg>

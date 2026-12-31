@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-label="Registry validation generates the research graph and website data">
+<title>Registry validation generates the research graph and website data</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 205 61 H 330" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 520 61 H 604 V 31 H 670" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 520 61 H 604 V 91 H 670" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="10" y="34" width="195" height="54" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="107.5" y="65.95" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Registry YAML</text>
+<rect x="330" y="34" width="190" height="54" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="425.0" y="65.95" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Validate</text>
+<rect x="670" y="10" width="220" height="42" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="780.0" y="35.95" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Research network</text>
+<rect x="670" y="70" width="220" height="42" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="780.0" y="95.95" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Website data</text>
+</svg>

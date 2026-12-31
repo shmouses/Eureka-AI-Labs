@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Illustrative proposed electron microscopy discovery loop: reconstruct spectral observations, choose a measurement, simulate or acquire the outcome, and use feedback">
+<title>Illustrative proposed electron microscopy discovery loop: reconstruct spectral observations, choose a measurement, simulate or acquire the outcome, and use feedback</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 218 42 H 233" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<path d="M 442 42 H 457" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<path d="M 666 42 H 681" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<path d="M 786 73 V 115 H 114 V 75" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="10" y="12" width="208" height="60" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="114.0" y="37.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">EELSpecNet / spectral</text>
+<text x="114.0" y="56.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">inference</text>
+<rect x="234" y="12" width="208" height="60" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="338.0" y="47.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Select next measurement</text>
+<rect x="458" y="12" width="208" height="60" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="562.0" y="47.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Digital microscope</text>
+<rect x="682" y="12" width="208" height="60" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="786.0" y="47.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">New observation</text>
+<text x="450" y="137" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#78968a" text-anchor="middle" font-weight="400">Update evidence and remaining budget</text>
+</svg>

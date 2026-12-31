@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img" aria-label="Scientific discovery loop">
+<title>Scientific discovery loop</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 209.75 36 H 232.75" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 436.5 36 H 459.5" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 663.25 36 H 686.25" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 790.125 61 V 90 H 109.875 V 64" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="10.0" y="12" width="199.75" height="48" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="109.875" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Perceive</text>
+<rect x="236.75" y="12" width="199.75" height="48" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="336.625" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Model</text>
+<rect x="463.5" y="12" width="199.75" height="48" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="563.375" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Reason &amp; act</text>
+<rect x="690.25" y="12" width="199.75" height="48" rx="6" stroke="#b98544" stroke-width="1.2" fill="#faf1e0"/>
+<text x="790.125" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Learn</text>
+</svg>

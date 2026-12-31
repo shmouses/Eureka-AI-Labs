@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" role="img" aria-label="Scientific modeling and simulation workflow">
+<title>Scientific modeling and simulation workflow</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 285.3333333333333 36 H 308.3333333333333" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 587.6666666666666 36 H 610.6666666666666" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="10.0" y="12" width="275.3333333333333" height="48" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="147.66666666666666" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Physical assumptions</text>
+<rect x="312.3333333333333" y="12" width="275.3333333333333" height="48" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="450.0" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Simulation &amp; prediction</text>
+<rect x="614.6666666666666" y="12" width="275.3333333333333" height="48" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="752.3333333333333" y="41.28" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Scientific validation</text>
+</svg>

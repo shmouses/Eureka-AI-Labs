@@ -1,0 +1,37 @@
+relationships:
+  - source: eelspecnet
+    target: electron-microscopy-lab
+    kind: observation-processing
+    status: proposed
+  - source: spectrum-image-analysis
+    target: electron-microscopy-lab
+    kind: observation-processing
+    status: proposed
+  - source: richardson-lucy-net
+    target: electron-microscopy-lab
+    kind: observation-processing
+    status: proposed
+  - source: spdfem
+    target: photonics-lab
+    kind: simulation
+    status: proposed
+  - source: autorec
+    target: electrochemistry-lab
+    kind: decision-policy
+    status: proposed
+  - source: hitl-active-learning
+    target: materials-discovery-lab
+    kind: prior-research
+    status: proposed
+  - source: automatoor
+    target: scireason-rl
+    kind: baseline-candidate
+    status: proposed
+  - source: scireason-rl
+    target: synthetic-discovery-lab
+    kind: benchmark
+    status: proposed
+  - source: scireason-rl
+    target: electron-microscopy-lab
+    kind: benchmark
+    status: proposed

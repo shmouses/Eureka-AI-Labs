@@ -1,0 +1,21 @@
+programs:
+  - id: perception-and-inference
+    name: Scientific Perception & Inference
+    question: How can AI extract reliable scientific knowledge from observations?
+    status: active
+    color: '#0d9488'
+  - id: modeling-and-simulation
+    name: Scientific Modeling & Simulation
+    question: How can AI represent, predict and simulate physical systems?
+    status: active
+    color: '#2563eb'
+  - id: reasoning-and-agency
+    name: Scientific Reasoning & Agency
+    question: How can AI formulate hypotheses, plan experiments and make scientific decisions?
+    status: active
+    color: '#9333ea'
+  - id: learning-and-generalization
+    name: Scientific Learning & Generalization
+    question: How can scientific capabilities transfer across unfamiliar problems and physical domains?
+    status: emerging
+    color: '#d97706'

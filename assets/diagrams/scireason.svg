@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-label="Decision policy, scientific environment, evaluation, and generalization">
+<title>Decision policy, scientific environment, evaluation, and generalization</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 206 39 H 294" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 294 76 H 206" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 505 56 H 554" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 710 56 H 750" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="10" y="20" width="196" height="73" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="108.0" y="61.45" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Decision policy</text>
+<rect x="294" y="20" width="211" height="73" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="399.5" y="61.45" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Scientific environment</text>
+<rect x="554" y="20" width="156" height="73" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="632.0" y="61.45" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#253c36" text-anchor="middle" font-weight="600">Evaluation</text>
+<rect x="750" y="20" width="140" height="73" rx="6" stroke="#b98544" stroke-width="1.2" fill="#faf1e0"/>
+<text x="820.0" y="61.12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">Generalization</text>
+<text x="250" y="31" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#78968a" text-anchor="middle" font-weight="400">action</text>
+<text x="250" y="96" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#78968a" text-anchor="middle" font-weight="400">feedback</text>
+</svg>

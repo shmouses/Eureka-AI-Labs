@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="Four research capabilities connect through a shared experimental benchmark and environment interface to digital laboratories">
+<title>Four research capabilities connect through a shared experimental benchmark and environment interface to digital laboratories</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#819f94"/></marker></defs>
+<path d="M 115.0 72 V 108" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 338.0 72 V 108" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 561.0 72 V 108" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 784.0 72 V 108" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 115 108 H 784" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 450 108 V 126" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="226" y="126" width="448" height="54" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="450.0" y="148.61" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#253c36" text-anchor="middle" font-weight="600">SciReason-RL: compare scientific decision</text>
+<text x="450.0" y="168.61" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#253c36" text-anchor="middle" font-weight="600">strategies</text>
+<path d="M 450 180 V 213" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="145" y="213" width="610" height="52" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="450.0" y="234.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Shared environment interface: observations · actions · outcomes ·</text>
+<text x="450.0" y="253.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">budgets</text>
+<path d="M 450 265 V 287" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 93.0 287 H 805.0" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M 93.0 287 V 307" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="10" y="307" width="166" height="58" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="93.0" y="333.62" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">Synthetic discovery</text>
+<text x="93.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">proposed</text>
+<path d="M 271.0 287 V 307" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="188" y="307" width="166" height="58" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="271.0" y="333.62" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">Electron microscopy</text>
+<text x="271.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">in development</text>
+<path d="M 449.0 287 V 307" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="366" y="307" width="166" height="58" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="449.0" y="325.12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">Computational</text>
+<text x="449.0" y="342.12" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">photonics</text>
+<text x="449.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">proposed</text>
+<path d="M 627.0 287 V 307" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="544" y="307" width="166" height="58" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="627.0" y="333.62" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">Electrochemistry</text>
+<text x="627.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">proposed</text>
+<path d="M 805.0 287 V 307" fill="none" stroke="#819f94" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+<rect x="722" y="307" width="166" height="58" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="805.0" y="333.62" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#253c36" text-anchor="middle" font-weight="600">Materials discovery</text>
+<text x="805.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#456257" text-anchor="middle" font-weight="400">proposed</text>
+<rect x="10" y="10" width="210" height="62" rx="6" stroke="#168477" stroke-width="1.2" fill="#e7f4f0"/>
+<text x="115.0" y="36.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Scientific perception &amp;</text>
+<text x="115.0" y="55.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">inference</text>
+<rect x="233" y="10" width="210" height="62" rx="6" stroke="#527cd1" stroke-width="1.2" fill="#edf2ff"/>
+<text x="338.0" y="36.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Scientific modeling &amp;</text>
+<text x="338.0" y="55.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">simulation</text>
+<rect x="456" y="10" width="210" height="62" rx="6" stroke="#9b68ca" stroke-width="1.2" fill="#f3ebfb"/>
+<text x="561.0" y="36.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Scientific reasoning &amp;</text>
+<text x="561.0" y="55.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">agency</text>
+<rect x="679" y="10" width="210" height="62" rx="6" stroke="#b98544" stroke-width="1.2" fill="#faf1e0"/>
+<text x="784.0" y="36.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">Scientific learning &amp;</text>
+<text x="784.0" y="55.78" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#253c36" text-anchor="middle" font-weight="600">generalization</text>
+</svg>

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eureka-research-registry"
+version = "0.1.0"
+description = "Research project and laboratory registry for an independent scientific AI initiative"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.scripts]
+eureka-registry = "eureka_registry.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

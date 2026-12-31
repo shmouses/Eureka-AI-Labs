@@ -1,0 +1,37 @@
+{
+  "schema_version": "eureka-agent-manifest/0.1",
+  "id": "eureka-ai-labs",
+  "role": "research-coordination-hub",
+  "status": "pilot",
+  "description": "Registry, research strategy, standards, static website and reproducible metadata for independent scientific AI research.",
+  "entry_points": {
+    "human_readme": "README.md",
+    "agent_guidance": "AGENTS.md",
+    "research_strategy": "planning/RESEARCH_STRATEGY.md",
+    "idea_register": "planning/IDEAS.md",
+    "roadmap": "ROADMAP.md",
+    "registry": "registry",
+    "evaluation_standard": "standards/evaluation.md",
+    "agent_ready_standard": "standards/agent-ready.md",
+    "source": "src/eureka_registry",
+    "tests": "tests",
+    "website": "docs/index.html"
+  },
+  "requirements": { "python": ">=3.10" },
+  "commands": {
+    "setup": {"argv": ["python", "-m", "pip", "install", "-e", "."], "side_effect": "installs dependencies; requires authorization"},
+    "validate": {"argv": ["eureka-registry", "validate"], "side_effect": "reads local registry"},
+    "generate_network": {"argv": ["eureka-registry", "graph", "--output", "docs/research-network.md"], "side_effect": "writes generated Markdown"},
+    "generate_site_data": {"argv": ["python", "scripts/build_site_data.py"], "side_effect": "writes generated website data"},
+    "generate_diagrams": {"argv": ["python", "scripts/build_diagrams.py"], "side_effect": "writes generated vector diagrams"},
+    "test": {"argv": ["python", "-m", "unittest", "discover", "-s", "tests", "-v"], "side_effect": "runs local test suite"}
+  },
+  "generated_paths": ["docs/research-network.md", "docs/research-data.js", "assets/diagrams"],
+  "scientific_runtime": null,
+  "external_tool_server": null,
+  "permissions": {
+    "note": "Descriptive metadata only; no authority is granted by this manifest.",
+    "default": "local inspection",
+    "requires_explicit_authorization": ["dependency installation", "network access", "remote mutations", "publication", "private data access", "instrument control"]
+  }
+}
