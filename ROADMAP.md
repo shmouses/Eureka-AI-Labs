@@ -14,7 +14,7 @@ The sequence is designed to test whether decision-making methods transfer betwee
 - [ ] Confirm brand clearance and choose a repository license before granting reuse rights.
 - [x] Record the research strategy and idea register.
 - [x] Pilot agent-ready documentation and machine-readable metadata in this hub.
-- [ ] Review and approve the public release of the repository and website.
+- [x] Review and publish the public research hub and [website](https://shmouses.github.io/Eureka-AI-Labs/).
 - [ ] Review authorized microscopy and other candidate research repositories when available.
 - [ ] Confirm the primary contribution, ownership and integration status of each existing asset.
 

@@ -10,7 +10,7 @@ The central ambition is to discover which scientific decision-making capabilitie
 
 Led by [Shayan Mousavi, PhD](https://github.com/shmouses).
 
-[Research vision](RESEARCH_VISION.md) · [Strategy](planning/RESEARCH_STRATEGY.md) · [Research programs](research/) · [Research network](docs/research-network.md) · [Roadmap](ROADMAP.md) · [Ideas](planning/IDEAS.md)
+[Research website](https://shmouses.github.io/Eureka-AI-Labs/) · [Research vision](RESEARCH_VISION.md) · [Strategy](planning/RESEARCH_STRATEGY.md) · [Research programs](research/) · [Research network](docs/research-network.md) · [Roadmap](ROADMAP.md) · [Ideas](planning/IDEAS.md)
 
 ## 1. The scientific problem
 
@@ -121,7 +121,7 @@ The hub provides [AGENTS.md](AGENTS.md), [structured repository metadata](agent-
 - [Research network](docs/research-network.md): detailed, registry-generated project and lab connections.
 - [Evaluation standards](standards/evaluation.md): reproducible scientific-agent experiments.
 - [Contribution guidelines](CONTRIBUTING.md): research integrity, reproducibility, and registration.
-- [Website source](docs/index.html): GitHub Pages-ready research hub.
+- [Research website](https://shmouses.github.io/Eureka-AI-Labs/) and [website source](docs/index.html): public research hub and interactive network.
 
 ### Reproduce the research registry
 
